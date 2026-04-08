@@ -1,0 +1,20 @@
+# UI and Environment
+streamlit
+python-dotenv
+
+# YouTube Data Extraction
+pytube
+youtube-transcript-api
+
+# LangChain Core & Logic
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# Google Gemini Integrations
+langchain-google-genai
+google-generativeai
+
+# Vector Database (Search)
+faiss-cpu

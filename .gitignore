@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# API Keys and Secrets
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# App specific
+transcript.txt
+faiss_index/
